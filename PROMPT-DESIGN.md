@@ -1,0 +1,9 @@
+# Prompt de référence — Anthony Design System
+
+Pour ce projet, applique **Anthony Design System (ADS) 1.0 — Atlas × Blueprint**. Lis `CHARTE-GRAPHIQUE.md` avant de développer. Utilise les tokens de `design-tokens.json` ou `docs/assets/tokens.css`, les composants de `docs/assets/components.css` et les exemples éditorial/application comme références. Engineering Atlas est la référence structurelle : https://soleanos.github.io/engineering-atlas/about.html.
+
+Je souhaite un résultat moderne, magnifique, premium, professionnel et réellement animé, sans apparence de site généré par IA. Conserve les fonds bleu glacier (#F3F8FC), le bleu pétrole (#006E82), l’encre (#153047), et le thème bleu nuit (#081A29) avec accent cyan (#67D3E2). Garde la typographie, les arrondis modérés, les bordures fines et la hiérarchie d’Atlas. Adapte librement la composition au contenu et aux fonctionnalités ; ne copie pas un template unique.
+
+Le motion design fait partie des exigences : transitions d'état, micro-interactions, entrées de sections et animations utiles pour expliquer les fonctionnalités. Utilise les durées, courbes et contraintes ADS. Respecte le reduced motion, le clavier et la fluidité. Pas de dégradés flashy, bento répétitif, glassmorphism gratuit, icônes ou schémas décoratifs à répétition, slogans creux. Préfère des aperçus fonctionnels, des détails précis et des contenus réels.
+
+Centralise les fondations graphiques, mets en œuvre les fonctionnalités et leurs états, prévois les thèmes clair/sombre et la navigation responsive. Vérifie le résultat dans un navigateur à plusieurs tailles, les interactions, l'accessibilité et les erreurs console. Livre les sources, un README et des captures réelles si possible ; indique clairement les limites. La charte est la source de vérité. Les choix propres au produit doivent être justifiés par son usage.
