@@ -1,6 +1,6 @@
 # Anthony Design System — Atlas × Blueprint
 
-Version 1.0.0. Identité officielle des projets d’Anthony : la structure d’Engineering Atlas, la palette Blueprint validée, des interfaces modernes et animées sans esthétique IA générique.
+Version 1.0.0. Identité officielle des projets d’Anthony : une palette de couleur validée, des interfaces modernes et animées sans esthétique IA générique.
 
 ## Démarrer
 Ouvrir `docs/index.html` ou, pour une expérience complète (copie presse-papiers, stockage), servir localement :
